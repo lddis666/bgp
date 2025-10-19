@@ -1,0 +1,55 @@
+2024-11-26-22-36-39
+
+--BEGIN TRAINING--
+----HYPERPARAMETER CONFIGURATION----
+WINDOW_SIZE: 60
+Model_NAME: LSTM
+Multi_Classification: False
+Baseline_Feature: False
+------------------------------------
+
+
+----LOAD DATASETS----
+TRAIN: 21468
+VALID: 7157
+TEST: 7158
+---------------------
+
+
+----TRAINING PROCESS----
+Training time: 0.07610114202612922 seconds
+
+Epoch: 0 | train loss: 0.7026 | valid accuracy: 0.51
+              precision    recall  f1-score   support
+
+      Nomarl       0.00      0.00      0.00      3528
+     Anomaly       0.51      1.00      0.67      3629
+
+    accuracy                           0.51      7157
+   macro avg       0.25      0.50      0.34      7157
+weighted avg       0.26      0.51      0.34      7157
+
+Training time: 0.07633767525355022 seconds
+
+Epoch: 1 | train loss: 0.3817 | valid accuracy: 0.61
+              precision    recall  f1-score   support
+
+      Nomarl       0.89      0.23      0.36      3528
+     Anomaly       0.56      0.97      0.72      3629
+
+    accuracy                           0.61      7157
+   macro avg       0.73      0.60      0.54      7157
+weighted avg       0.73      0.61      0.54      7157
+
+Training time: 0.07890714988822028 seconds
+
+Epoch: 2 | train loss: 0.8730 | valid accuracy: 0.51
+              precision    recall  f1-score   support
+
+      Nomarl       0.50      0.02      0.03      3528
+     Anomaly       0.51      0.98      0.67      3629
+
+    accuracy                           0.51      7157
+   macro avg       0.50      0.50      0.35      7157
+weighted avg       0.50      0.51      0.36      7157
+

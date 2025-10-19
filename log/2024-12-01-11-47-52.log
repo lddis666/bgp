@@ -1,0 +1,112 @@
+2024-12-01-11-47-52
+
+--BEGIN TRAINING--
+----HYPERPARAMETER CONFIGURATION----
+WINDOW_SIZE: 100
+Model_NAME: BGP-Sherlock
+Multi_Classification: False
+Baseline_Feature: False
+------------------------------------
+
+
+----LOAD DATASETS----
+TRAIN: 21300
+VALID: 7101
+TEST: 7102
+---------------------
+
+
+----TRAINING PROCESS----
+Training time: 0.0873776169510575 seconds
+
+Epoch: 0 | train loss: 0.2005 | valid accuracy: 0.92
+              precision    recall  f1-score   support
+
+      Nomarl       0.89      0.96      0.92      3472
+     Anomaly       0.96      0.88      0.92      3629
+
+    accuracy                           0.92      7101
+   macro avg       0.92      0.92      0.92      7101
+weighted avg       0.92      0.92      0.92      7101
+
+Training time: 0.08414334005063719 seconds
+
+Epoch: 1 | train loss: 0.1565 | valid accuracy: 0.93
+              precision    recall  f1-score   support
+
+      Nomarl       0.92      0.94      0.93      3472
+     Anomaly       0.95      0.92      0.93      3629
+
+    accuracy                           0.93      7101
+   macro avg       0.93      0.93      0.93      7101
+weighted avg       0.93      0.93      0.93      7101
+
+Training time: 0.0852903646749777 seconds
+
+Epoch: 2 | train loss: 0.1076 | valid accuracy: 0.93
+              precision    recall  f1-score   support
+
+      Nomarl       0.89      0.98      0.93      3472
+     Anomaly       0.98      0.88      0.93      3629
+
+    accuracy                           0.93      7101
+   macro avg       0.93      0.93      0.93      7101
+weighted avg       0.93      0.93      0.93      7101
+
+Training time: 0.08470422083193117 seconds
+
+Epoch: 3 | train loss: 0.1092 | valid accuracy: 0.94
+              precision    recall  f1-score   support
+
+      Nomarl       0.91      0.97      0.94      3472
+     Anomaly       0.97      0.90      0.94      3629
+
+    accuracy                           0.94      7101
+   macro avg       0.94      0.94      0.94      7101
+weighted avg       0.94      0.94      0.94      7101
+
+Training time: 0.08482424131742827 seconds
+
+Epoch: 4 | train loss: 0.1671 | valid accuracy: 0.93
+              precision    recall  f1-score   support
+
+      Nomarl       0.90      0.96      0.93      3472
+     Anomaly       0.96      0.90      0.93      3629
+
+    accuracy                           0.93      7101
+   macro avg       0.93      0.93      0.93      7101
+weighted avg       0.93      0.93      0.93      7101
+
+Training time: 0.08369231224060059 seconds
+
+Epoch: 5 | train loss: 0.1586 | valid accuracy: 0.94
+              precision    recall  f1-score   support
+
+      Nomarl       0.91      0.97      0.94      3472
+     Anomaly       0.97      0.90      0.94      3629
+
+    accuracy                           0.94      7101
+   macro avg       0.94      0.94      0.94      7101
+weighted avg       0.94      0.94      0.94      7101
+
+Average Training Time: 0.08500534934443875 
+
+------------------------
+
+
+----TESTING PROCESS----
+LOAD PARAMETERS FOR EPOCH 5
+Testing time: 0.002466120161451735 seconds
+
+              precision    recall  f1-score   support
+
+      nomarl       0.90      0.97      0.94      3472
+     anomaly       0.97      0.90      0.93      3630
+
+    accuracy                           0.94      7102
+   macro avg       0.94      0.94      0.94      7102
+weighted avg       0.94      0.94      0.94      7102
+
+-----------------------
+
+

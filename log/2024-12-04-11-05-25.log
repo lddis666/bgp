@@ -1,0 +1,12 @@
+2024-12-04-11-05-25
+
+--BEGIN TRAINING--
+----HYPERPARAMETER CONFIGURATION----
+WINDOW_SIZE: 80
+Model_NAME: BGP-Sherlock
+Multi_Classification: False
+Baseline_Feature: False
+------------------------------------
+
+
+----LOAD DATASETS----

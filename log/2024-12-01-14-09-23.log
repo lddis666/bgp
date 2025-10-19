@@ -1,0 +1,140 @@
+2024-12-01-14-09-23
+
+--BEGIN TRAINING--
+----HYPERPARAMETER CONFIGURATION----
+WINDOW_SIZE: 100
+Model_NAME: BGP-Sherlock
+Multi_Classification: True
+Baseline_Feature: False
+------------------------------------
+
+
+----LOAD DATASETS----
+TRAIN: 14028
+VALID: 4677
+TEST: 4678
+---------------------
+
+
+----TRAINING PROCESS----
+Training time: 0.089442946694114 seconds
+
+Epoch: 0 | train loss: 1.0887 | valid accuracy: 0.65
+                         precision    recall  f1-score   support
+
+                 normal       0.75      0.83      0.79      1048
+          Prefix Hijack       0.70      0.64      0.67       749
+             Route Leak       0.53      0.74      0.62       721
+                 Outage       0.72      0.93      0.81       811
+            Path Hijack       0.49      0.44      0.47       684
+Legitimate Route Hijack       0.60      0.16      0.25       664
+
+               accuracy                           0.65      4677
+              macro avg       0.63      0.62      0.60      4677
+           weighted avg       0.64      0.65      0.62      4677
+
+Training time: 0.08483135916969993 seconds
+
+Epoch: 1 | train loss: 1.3345 | valid accuracy: 0.68
+                         precision    recall  f1-score   support
+
+                 normal       0.73      0.87      0.79      1048
+          Prefix Hijack       0.71      0.64      0.67       749
+             Route Leak       0.56      0.77      0.64       721
+                 Outage       0.86      0.89      0.88       811
+            Path Hijack       0.55      0.44      0.49       684
+Legitimate Route Hijack       0.57      0.32      0.41       664
+
+               accuracy                           0.68      4677
+              macro avg       0.66      0.65      0.65      4677
+           weighted avg       0.67      0.68      0.67      4677
+
+Training time: 0.08513764359734276 seconds
+
+Epoch: 2 | train loss: 0.7841 | valid accuracy: 0.67
+                         precision    recall  f1-score   support
+
+                 normal       0.70      0.86      0.77      1048
+          Prefix Hijack       0.72      0.66      0.69       749
+             Route Leak       0.57      0.75      0.65       721
+                 Outage       0.88      0.81      0.85       811
+            Path Hijack       0.49      0.52      0.51       684
+Legitimate Route Hijack       0.64      0.27      0.38       664
+
+               accuracy                           0.67      4677
+              macro avg       0.67      0.65      0.64      4677
+           weighted avg       0.68      0.67      0.66      4677
+
+Training time: 0.08537349484183572 seconds
+
+Epoch: 3 | train loss: 1.0646 | valid accuracy: 0.69
+                         precision    recall  f1-score   support
+
+                 normal       0.76      0.86      0.80      1048
+          Prefix Hijack       0.74      0.65      0.69       749
+             Route Leak       0.58      0.74      0.65       721
+                 Outage       0.83      0.91      0.87       811
+            Path Hijack       0.54      0.46      0.49       684
+Legitimate Route Hijack       0.58      0.38      0.46       664
+
+               accuracy                           0.69      4677
+              macro avg       0.67      0.67      0.66      4677
+           weighted avg       0.68      0.69      0.68      4677
+
+Training time: 0.08610376769846136 seconds
+
+Epoch: 4 | train loss: 0.7745 | valid accuracy: 0.69
+                         precision    recall  f1-score   support
+
+                 normal       0.74      0.91      0.82      1048
+          Prefix Hijack       0.79      0.61      0.69       749
+             Route Leak       0.58      0.74      0.65       721
+                 Outage       0.82      0.92      0.87       811
+            Path Hijack       0.55      0.50      0.52       684
+Legitimate Route Hijack       0.60      0.31      0.41       664
+
+               accuracy                           0.69      4677
+              macro avg       0.68      0.67      0.66      4677
+           weighted avg       0.69      0.69      0.68      4677
+
+Training time: 0.08584473566575483 seconds
+
+Epoch: 5 | train loss: 0.9380 | valid accuracy: 0.70
+                         precision    recall  f1-score   support
+
+                 normal       0.75      0.89      0.81      1048
+          Prefix Hijack       0.76      0.65      0.70       749
+             Route Leak       0.60      0.73      0.66       721
+                 Outage       0.86      0.91      0.88       811
+            Path Hijack       0.54      0.52      0.53       684
+Legitimate Route Hijack       0.64      0.36      0.46       664
+
+               accuracy                           0.70      4677
+              macro avg       0.69      0.68      0.67      4677
+           weighted avg       0.70      0.70      0.69      4677
+
+Average Training Time: 0.08612232461120144 
+
+------------------------
+
+
+----TESTING PROCESS----
+LOAD PARAMETERS FOR EPOCH 5
+Testing time: 0.002562857962943412 seconds
+
+               precision    recall  f1-score   support
+
+       nomarl       0.74      0.90      0.81      1048
+prefix hijack       0.76      0.65      0.70       749
+   route leak       0.62      0.75      0.68       721
+     breakout       0.86      0.93      0.89       812
+   fake route       0.55      0.51      0.53       684
+       defcon       0.64      0.37      0.47       664
+
+     accuracy                           0.71      4678
+    macro avg       0.70      0.69      0.68      4678
+ weighted avg       0.70      0.71      0.70      4678
+
+-----------------------
+
+

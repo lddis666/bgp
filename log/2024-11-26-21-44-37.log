@@ -1,0 +1,19 @@
+2024-11-26-21-44-37
+
+--BEGIN TRAINING--
+----HYPERPARAMETER CONFIGURATION----
+WINDOW_SIZE: 60
+Model_NAME: LSTM
+Multi_Classification: False
+Baseline_Feature: False
+------------------------------------
+
+
+----LOAD DATASETS----
+TRAIN: 21468
+VALID: 7157
+TEST: 7158
+---------------------
+
+
+----TRAINING PROCESS----

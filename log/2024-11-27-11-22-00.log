@@ -1,0 +1,112 @@
+2024-11-27-11-22-00
+
+--BEGIN TRAINING--
+----HYPERPARAMETER CONFIGURATION----
+WINDOW_SIZE: 80
+Model_NAME: LSTM
+Multi_Classification: False
+Baseline_Feature: False
+------------------------------------
+
+
+----LOAD DATASETS----
+TRAIN: 21384
+VALID: 7129
+TEST: 7130
+---------------------
+
+
+----TRAINING PROCESS----
+Training time: 0.07568422146697543 seconds
+
+Epoch: 0 | train loss: 0.5731 | valid accuracy: 0.51
+              precision    recall  f1-score   support
+
+      Nomarl       0.00      0.00      0.00      3500
+     Anomaly       0.51      1.00      0.67      3629
+
+    accuracy                           0.51      7129
+   macro avg       0.25      0.50      0.34      7129
+weighted avg       0.26      0.51      0.34      7129
+
+Training time: 0.07642712664248338 seconds
+
+Epoch: 1 | train loss: 0.5209 | valid accuracy: 0.51
+              precision    recall  f1-score   support
+
+      Nomarl       0.43      0.02      0.04      3500
+     Anomaly       0.51      0.97      0.67      3629
+
+    accuracy                           0.51      7129
+   macro avg       0.47      0.50      0.35      7129
+weighted avg       0.47      0.51      0.36      7129
+
+Training time: 0.07548107389193862 seconds
+
+Epoch: 2 | train loss: 0.3962 | valid accuracy: 0.53
+              precision    recall  f1-score   support
+
+      Nomarl       0.65      0.10      0.18      3500
+     Anomaly       0.52      0.95      0.67      3629
+
+    accuracy                           0.53      7129
+   macro avg       0.59      0.52      0.42      7129
+weighted avg       0.58      0.53      0.43      7129
+
+Training time: 0.07543480360685889 seconds
+
+Epoch: 3 | train loss: 0.9823 | valid accuracy: 0.51
+              precision    recall  f1-score   support
+
+      Nomarl       0.76      0.01      0.02      3500
+     Anomaly       0.51      1.00      0.68      3629
+
+    accuracy                           0.51      7129
+   macro avg       0.64      0.50      0.35      7129
+weighted avg       0.64      0.51      0.36      7129
+
+Training time: 0.07622305670780923 seconds
+
+Epoch: 4 | train loss: 0.4749 | valid accuracy: 0.51
+              precision    recall  f1-score   support
+
+      Nomarl       0.00      0.00      0.00      3500
+     Anomaly       0.51      1.00      0.67      3629
+
+    accuracy                           0.51      7129
+   macro avg       0.25      0.50      0.34      7129
+weighted avg       0.26      0.51      0.34      7129
+
+Training time: 0.07575038724870824 seconds
+
+Epoch: 5 | train loss: 0.3364 | valid accuracy: 0.55
+              precision    recall  f1-score   support
+
+      Nomarl       0.73      0.12      0.20      3500
+     Anomaly       0.53      0.96      0.68      3629
+
+    accuracy                           0.55      7129
+   macro avg       0.63      0.54      0.44      7129
+weighted avg       0.63      0.55      0.45      7129
+
+Average Training Time: 0.0758334449274623 
+
+------------------------
+
+
+----TESTING PROCESS----
+LOAD PARAMETERS FOR EPOCH 5
+Testing time: 0.0012194705860955374 seconds
+
+              precision    recall  f1-score   support
+
+      nomarl       0.76      0.11      0.20      3500
+     anomaly       0.53      0.97      0.68      3630
+
+    accuracy                           0.55      7130
+   macro avg       0.65      0.54      0.44      7130
+weighted avg       0.64      0.55      0.45      7130
+
+-----------------------
+
+
